@@ -78,7 +78,7 @@
       * [[(QL)12200 and 12300|network/infinibandQ/intel/12200]]
     * Mellanox
       * [[EDR Switch-IB SB7800|network/infiniband/mellanox/sb7800]]
-      * [[FDR Switch-IB SX6036|network/infiniband/mellanox/sx6036]]
+      * [[FDR Switch-IB SX6036|https://github.com/alces-software/knowledgebase/wiki/Mellanox-SX6036-IB-Switch]]
 
 ***
 ### Power distribution units
