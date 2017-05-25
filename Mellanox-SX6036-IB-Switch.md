@@ -1,10 +1,10 @@
-# Mellanox SX6036 EDR/100Gb Management 36-port IB switch
+# Mellanox SX6036 FDR/56Gb Management 36-port IB switch
 
 ## Hardware overview
-* 36-port 100Gb 1U Infiniband switch, dual PSU
+* 36-port 56Gb 1U Infiniband switch, dual PSU
 * Front-to-rear airflow (intake through RJ45 ports, exhaust over PSU), with reverse airflow PSUs/fans available
 * Dedicated management port
-* Can run 100Gb Ethernet or Infiniband; not both on the same switch
+* Can run 56Gb Ethernet or Infiniband; not both on the same switch
 
 ## Standard Base Configuration
 * Connect to the switch via serial console  (115200 baud, 0/n/1); serial cable comes with switch
@@ -59,7 +59,7 @@ show version
 
 ***
 ## Cable support
-* Use officially branded Mellanox EDR cables only
+* Use officially branded Mellanox FDR cables only
 
 ***
 ## Known issues
