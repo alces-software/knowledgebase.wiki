@@ -7,7 +7,7 @@
 * Can run 56Gb Ethernet or Infiniband; not both on the same switch
 
 ## Standard Base Configuration
-* Connect to the switch via serial console  (115200 baud, 0/n/1); serial cable comes with switch
+* Connect to the switch via serial console  (9600 baud, 0/n/1); serial cable comes with switch
 * Apply power to switch
 * Wait for the switch to boot; takes about 2 minutes
 * Login with the default username/password (admin/admin)
