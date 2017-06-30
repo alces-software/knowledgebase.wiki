@@ -9,6 +9,38 @@
  * One SSD (with front-facing IB mez) or two SSDs (1.8" size)
  * 8 DIMM slots; requires 1 DIMM to boot; max of 512GB RAM (8 x 64GB); slots 5-8 require CPU2 to be installed
 
+## Chassis Configuration
+
+The initial chassis configuration on an FC430 chassis is performed from a node's BIOS setup screen. Connect a keyboard and monitor to a node and hit F2 to enter the setup, then:
+
+ 1. Select _iDRAC Settings_
+ 2. Select _CMC Network_
+ 3. Set the _DNS CMC Name_ to the chassis hostname
+ 4. Set the IP address, netmask and gateway for the switch
+
+Once the IP address has been configured then the chassis can be accessed via SSH, as follows:
+
+ 1. Login as the root user
+ ```
+ ssh root@switch_ip
+ ```
+ 2. Set the chassis hostname
+ ```
+ setsysinfo -c chassisname mychassisname
+ ```
+ 3. Change the admin username to admin (instead of root)
+ ```
+ config -g cfgUserAdmin -i 1 -o cfgUserAdminUserName admin
+ ```
+ 4. Set the admin password
+ ```
+ config -g cfgUserAdmin -i 1 -o cfgUserAdminPassword myadminpassword
+ ```
+ 5. Change the chassis redundancy policy to allow all nodes to come up
+ ```
+ config -g cfgChassisPower -o cfgChassisRedundancyPolicy 0
+ ```
+
 ## Profile 'Cluster Slave'
 
 ***
