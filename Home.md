@@ -67,7 +67,7 @@
       * [[PC6248|network/ethernet1/dell/pc6248]] 1Gb switch with module slots
       * [[N1000/N2000 series|network/ethernet1/dell/n2048]] 1Gb Ethernet switches
       * [[N3000/N4000 series|network/ethernet1/dell/n4032]] 10Gb Ethernet switches
-      * [[S3048-ON|network/ethernet1/dell/Dell-S3048-ON]] 1Gb Ethernet switch
+      * [[S3048-ON|https://github.com/alces-software/knowledgebase/wiki/Dell-S3048-ON]] 1Gb Ethernet switch
       * [[S6000|network/ethernet1/dell/S6000]] 40Gb Ethernet switch
       * [[S6010|network/ethernet1/dell/S6010]] 40Gb Ethernet switch
     * HP
