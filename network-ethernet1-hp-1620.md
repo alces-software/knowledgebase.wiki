@@ -57,5 +57,5 @@ Device -> Device Maintenance -> Electronic label
 ***
 ## Known issues
 * Does not support redundant PSUs
-* Switch occasionally crashes when enabling spanning-tree (firmware 11.106)
+* Switch occasionally crashes when enabling spanning-tree (firmware version 5.20.99, Release 1113)
  
