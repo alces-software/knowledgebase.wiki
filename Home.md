@@ -71,6 +71,7 @@
       * [[S6000|network/ethernet1/dell/S6000]] 40Gb Ethernet switch
       * [[S6010|network/ethernet1/dell/S6010]] 40Gb Ethernet switch
     * HP
+      * [[HP1620|network/ethernet1/hp/1620]] 1Gb 48-port switch
       * [[HP2920|network/ethernet1/hp/2929]] 1Gb 48-port switch
       * [[HP5900|network/ethernet1/hp/5900]] 10Gb 48-port switch with QSFP ports
     * Cisco
