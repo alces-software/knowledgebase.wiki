@@ -41,6 +41,8 @@ Select finish to return to main BIOS menu
 
 ```
 Processor Settings -> Logical Processor = Disabled
+```
+```
 Boot settings -> Boot Mode = BIOS
 ```
  * Choose the network interface card (NIC) you want to PXE boot from. This will either be:
@@ -64,6 +66,9 @@ System Performance -> Select the "Performance" profile
 ```
 System Security -> Set AC power recovery to "OFF"
 ```
+```
+Miscellaneous Settings -> F1/F2 Prompt on Error = Disabled
+```
 
 **If** your C6320 has 1Gb network ports in and you will not be using the onboard 10Gb ports, you can disable them by making this setting: 
 ```
@@ -77,6 +82,9 @@ Press TAB to highlight the FINISH button and press return; save and exit to main
 6. From the main BIOS menu, select 'iDRAC settings'. Make the following change:
 ```
 Network -> IPMI settings -> enable IPMI-over-LAN = enabled
+```
+```
+Thermal - Thermal Profile = Maximum Performance
 ```
 
 Select BACK to return to the main iDRAC settings page, and select FINISH to exit, saving the changed settings.
