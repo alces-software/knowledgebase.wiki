@@ -7,8 +7,9 @@
     * C-series
       * [[C6220|server/dell/cseries/c6220]]
       * [[C4130|server/dell/cseries/c4130]]
-      * [[C6320|Dell/C6320-server]]
+      * [[C6320|Dell/C6320-server]] (Haswell/Broadwell)
       * [[C6320P|Dell/C6320p-server]] (bootable Xeon Phi)
+      * [[C6420|Dell/C6420-server]] (Skylake/Kabylake)
     * FX-series
       * [[FC430|server/dell/fxseries/fc430]]
     * M-series
@@ -19,6 +20,7 @@
       * [[R430|Dell/R430-server]]
       * [[R515|server/dell/rseries/r515]]
       * [[R630|server/dell/rseries/r630]]
+      * [[R640|server/dell/rseries/r640]]
       * [[R720|server/dell/rseries/r720]]
       * [[R730|server/dell/rseries/r730]]
     * Integrated Dell Remote Access Controller ([[iDRAC|server/dell/idrac]])
