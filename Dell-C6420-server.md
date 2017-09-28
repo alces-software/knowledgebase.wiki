@@ -54,8 +54,8 @@ Boot settings -> Boot BIOS settings -> BIOS Boot sequence -> Choose boot HDD as 
 
 Make the following settings:
 ```
-Serial communication -> serial communication = ON via COM2
-Serial communication -> serial port address = device1=COM1, device2=COM2
+Serial communication -> serial port address = COM2
+Serial communication -> redirect after boot = Disabled
 ```
 ```
 System Performance -> Select the "Performance" profile
