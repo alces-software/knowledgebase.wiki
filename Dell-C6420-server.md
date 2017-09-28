@@ -39,6 +39,9 @@ Select finish to return to main BIOS menu
 4. From the main menu, select 'System BIOS' again.
 5. Make the following changes to the default settings:
 
+```
+Boot settings -> Boot Mode -> BIOS
+```
  * Choose the network interface card (NIC) you want to PXE boot from. This will either be:
       1. The onboard 10Gb SFP+ port (listed as onboard NIC XE)
    or
