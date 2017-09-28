@@ -27,6 +27,9 @@ System Information -> Note down Firmware Revisions for BIOS
 Processor Settings -> Logical Processor (HyperThreading) -> Disabled 
 ```
 ```
+Boot settings -> Boot Mode -> BIOS
+```
+```
 Boot settings -> Boot Option Sequence -> Change boot order to 1.NIC, 2.HDD
 ```
 N.B. exit this screen by pressing ENTER, not ESC (which cancels changes)
