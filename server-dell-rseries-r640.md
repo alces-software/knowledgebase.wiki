@@ -34,22 +34,22 @@ Boot settings -> Boot Option Sequence -> Change boot order to 1.NIC, 2.HDD
 ```
 N.B. exit this screen by pressing ENTER, not ESC (which cancels changes)
 ```
-System settings -> Serial communication -> Serial Communication “On with Console Redirection via COM2”
+Serial communication -> Serial Communication “On with Console Redirection via COM2”
 ```
 ```
-System settings -> Serial communication -> Serial Port Address “Serial Device 1: COM1, Serial Device 2: COM2”
+Serial communication -> Serial Port Address “Serial Device 1: COM1, Serial Device 2: COM2”
 ```
 ```
-System settings -> Serial communication -> Redirect after boot = disabled
+Serial communication -> Redirect after boot = disabled
 ```
 ```
-System settings -> System profile settings -> System profile "performance"
+System profile settings -> System profile "performance"
 ```
 ```
-System settings -> System security -> AC power recovery -> OFF
+System security -> AC power recovery -> OFF
 ```
 ```
-System settings -> Miscellaneous Settings -> F1 prompt on error = disabled
+Miscellaneous Settings -> F1 prompt on error = disabled
 ```
 ```
 Press Finish Button -> Save Changes
@@ -59,12 +59,6 @@ iDRAC menu -> Note iDRAC (BMC) Version Numbers on Main Page
 ```
 ```
 iDRAC menu -> Network -> Enable IPMI over LAN = enabled
-```
-```
-iDRAC menu -> Front panel security -> LCD message = user-defined
-```
-```
-iDRAC menu -> Front panel security -> User string "hostname"
 ```
 ```
 Exit -> Save Settings and Exit
