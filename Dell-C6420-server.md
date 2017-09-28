@@ -40,7 +40,8 @@ Select finish to return to main BIOS menu
 5. Make the following changes to the default settings:
 
 ```
-Boot settings -> Boot Mode -> BIOS
+Processor Settings -> Logical Processor = Disabled
+Boot settings -> Boot Mode = BIOS
 ```
  * Choose the network interface card (NIC) you want to PXE boot from. This will either be:
       1. The onboard 10Gb SFP+ port (listed as onboard NIC XE)
