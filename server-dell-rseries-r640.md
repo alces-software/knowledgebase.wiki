@@ -127,7 +127,7 @@ Dell provides tools to perform BIOS and BMC configuration settings from Linux. T
 ***
 ### RAID disks and storage
 
-The R630 can be supplied with:
+The R640 can be supplied with:
 
  * No RAID controller; supports SATA disks or SSDs, or no disks at all. This configuration required no hardware setup. SAS disks are not supported without a RAID controller. RAID controller slot is empty but cannot be used for anything else. 
  * R630 supports PCI-express NVMe SSDs mounted in the front disk bays. These do not require a RAID card, and deliver between 1-1.5GB/sec of throughput per disk. 
@@ -164,7 +164,7 @@ Some simple rules for installing add-on cards:
 ## Hardware support
 
  * Call Dell on 01344-860456 with the service tag for the machine.
- * R630 asset tag is printed on a pull-out tag on the front of the chassis with a QR code
+ * R430 asset tag is printed on a pull-out tag on the front of the chassis with a QR code
  * [Use this](http://creativyst.com/Doc/Articles/HT/Dell/DellNumb.htm) to convert tags to express service codes
  
 Fault finding may require a DSET report to be generated. Use the latest available DSET revision, and use "RHEL6" or "RHEL7" as the OS type. DSET will not install or run properly if the LSI MegaCLI monitor is installed, so use RPM to remove this first and YUM to install it again afterwards if necessary.
