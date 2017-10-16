@@ -38,12 +38,12 @@ passwd
 ```
 * Power down the switch, then power it back up after 60 seconds and check the settings have applied.
 * Record details on customer asset sheet
- - Asset Tag / Serial Number
- - Firmware revision
- - Name
- - IP Details of management interface
- - Username/password
- - Any settings applied that are not part of the standard configuration above
+  - Asset Tag / Serial Number
+  - Firmware revision
+  - Name
+  - IP Details of management interface
+  - Username/password
+  - Any settings applied that are not part of the standard configuration above
 
 ***
 
