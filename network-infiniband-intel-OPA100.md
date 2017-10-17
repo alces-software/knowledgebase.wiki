@@ -32,6 +32,10 @@ setDefaultRoute -h <ipaddress>
 ```
 setSystemName
 ```
+* Set the IB node description; e.g.
+```
+setnodedesc ibedge05
+```
 * Set the username and password (default old password: adminpass)
 ```
 passwd 
