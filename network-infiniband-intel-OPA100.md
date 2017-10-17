@@ -75,3 +75,5 @@ passwd
 * If a fixed PSU fails, the switch must be physically replaced
 * Omnipath fabric is not compatible with Mellanox Infiniband (or previous generations of Intel Infiniband)
 * Not all switch ports support all cable types/lengths; check vendor documentation for your particular switch model
+* Earlier firmware revisions do not seem to set the admin password properly, and let you login using the original manufacturer password at least while the switch is booting. Recommend keeping the Ethernet interface on a (very) private VLAN to mitigate this.
+* Prompt display setting is not saved across reboots
