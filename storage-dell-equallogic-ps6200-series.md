@@ -4,10 +4,9 @@
  * 2U (X, S, XS), or 4U (E) configurations available
 
 
-![draft](http://upload.wikimedia.org/wikipedia/commons/f/ff/DRAFT_ICON.png)
 ## Initial Setup
 
-1. Power machine and connect via serial cable to active storage controller.
+1. Power machine and connect via serial cable to active storage controller (The serial settings are: 9600 baud, no parity, 8 data bits, 1 stop bit, no flow control).
 2. Login with group username and password (grpadmin/grpadmin is the default).
 3. Answer "Yes" to configuration wizard prompt.
 4. Answer "Yes" to second configuration wizard prompt.
@@ -22,15 +21,6 @@
 13. Set password for group if prompted or enter password if joining an existing group.
 
 
-## RAID configuration
-
-1. Login to Group Manager by entering the group IP address into your browser. Username is "grpadmin" and the password is the set group password.
-2. Expand "Members" group in left panel and select the storage device.
-3. Click "Yes" to the popup asking if you want to configure storage RAID.
-4. Set name of storage device.
-5. Click through dialogues keeping the default settings and finish.
-
-
 ## Setting management network
 
 1. Having logged into the Group Manager and selected the member from the members list, open the "Network" tab.
@@ -40,6 +30,15 @@
 5. Enable interface.
 6. Restrict to management access.
 6. Click "OK".
+
+
+## RAID configuration
+
+1. Login to Group Manager by entering the group IP address into your browser. Username is "grpadmin" and the password is the set group password.
+2. Expand "Members" group in left panel and select the storage device.
+3. Click "Yes" to the popup asking if you want to configure storage RAID.
+4. Set name of storage device.
+5. Click through dialogues keeping the default settings and finish.
 
 
 ## Pool configuration
