@@ -4,6 +4,7 @@
  * 2U (X, S, XS), or 4U (E) configurations available
 
 
+***
 ## Initial Setup
 
 1. Power machine and connect via serial cable to active storage controller (The serial settings are: 9600 baud, no parity, 8 data bits, 1 stop bit, no flow control).
