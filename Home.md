@@ -54,8 +54,10 @@
         * [[MD3060e|storage/dell/md3060e]] SAS expansion enclosure
         * [[MD34x0|storage/dell/md34x0]] SAS arrays (MD3400, MD3420, MD3460)
         * [[MD3660i|storage/dell/md36x0i]] iSCSI array
-     * HP
-        * [[MSA2040|storage/hp/msa2040]] SAS array
+     * EqualLogic Series
+        * [[PS6200|storage/dell/ps6200/series]] PS6200 Series
+   * HP
+      * [[MSA2040|storage/hp/msa2040]] SAS array
   * Panasas
   * Seagate/Xyratex
 
