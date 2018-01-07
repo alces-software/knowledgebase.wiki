@@ -94,29 +94,55 @@ Select BACK to return to the main iDRAC settings page, and select FINISH to exit
 
 
 ***
-### Upgrading firmware
+## Upgrading firmware
 
-1. Three firmware payloads are required which must be compatible with each other. Firmware must be applied in the following order:
- * Fan control board (FCB); once for the C6000 chassis (run the update on the 4th node - lower right sled from front)
+Three firmware payloads are required which must be compatible with each other. Firmware must be applied in the following order:
+ * Chassis manager (CM); once for the C6400 chassis (run the update on the any node)
  * iDRAC (integrated Dell remote access controller); once per node
  * BIOS; once per node
 
-2. Other component firmware may also be required:
+Other component firmware may also be required:
  * Hard disks; usually ship with recent firmware when new, but update may be needed if drives are replaced
  * NIC; usually ship with latest firmware, but may need to be updated for new features/better performance
  * Infiniband; Mellanox HBAs regularly ship with old firmware and should always be updated from Linux
 
-3. Firmware can be applied from Linux using a BIN file, or from a bootable DOS environment. 
+### Upgrading using Linux binaries
+
+Firmware for iDRAC and BIOS can be applied from Linux using a BIN file, or from a bootable DOS environment. 
  * Linux firmware upgrade is safe for BIOS (ROM is loaded to BMC first then applied on the next reboot), but can damage the machine if a BMC or FCB firmware is interrupted. Take precautions to ensure that power will not be interrupted during firmware update procedure. 
  * All DOS firmware upgrades may damage the machine if interrupted while running. 
+ * Download new firmware from Dell support site; www.dell.com/support; enter service tag and select Linux OS
+ * Execute the BMC and BIOS update packages on the nodes. 
+ * Multiple nodes can be done in parallel. 
 
-4. Download new firmware from Dell support site; www.dell.com/support
+### Updating chassis management (CM) devices
 
-5. If using the Linux update binaries, execute the BMC and BIOS update packages on the nodes. If upgrading the FCB firmware, run this ONLY from the lower-right hand node, looking from the front. The command line switches `-f -n -q` will cause the update packages to run automatically without prompting or rebooting. BMC and FCB updates take 5-10 minutes to apply, and BIOS takes around 20 seconds to install (and a reboot to apply). 
+For updating chassis managers, follow this process from ONE node in the chassis ONLY:
 
-6. If using DOS firmware update packages, boot into DOS and run the updates one by one. You don't need to reboot after each one, but reboot at the end of the process. The DOS environment can be delivered via USB boot, or via PXE boot. 
-
-7. Each node must have power removed after doing firmware updates, and have BIOS settings reapplied. If the FCB has been upgraded, the entire chassis must be disconnected from power for at least 90 seconds. Failure to follow these suggestions will result in inconsistent behaviour, possibly many days or weeks after the updates were applied. 
+* Download the firmware package, and unzip it. It is usually one file called "cm.sc"
+* Use the following ipmitool command on the nodes to confirm the current CM version installed:
+```
+[root@node001[mycluster] ~]# ipmitool raw 0x30 0x12
+ 01 e5 1b 01 22 01 00 00 00 01 02 00 01 2d 37 ff
+ ff 08 c2 00 00 00 08 01 08 10 64 23 fa 01
+```
+* Look at bytes 4 and 5 on the first line to find the current version (e.g. version 1.22 in the above)
+* Put the firmware package on an NFS share that the iDRACs have access to 
+* SSH into ONE of the iDRACs in the chassis and apply the update, using the following commands. N.B. these commands assume your update file is called "cm.sc" and your NFS server is 10.11.0.51 sharing a filesystem called "/export/data1":
+```
+racadm update -f cm.sc -l 10.11.0.51:/export/data1
+```
+* The update will take just a few seconds to start and output the following if it succeeded:
+```
+RAC1066: Firmware update for cm.sc initiated successfully.
+```
+* Wait for at least 10 minutes to allow the chassis to update itself. Fans will be tested during this period, so a large cluster will sound noisy.
+* Use ipmitool to check that the new version has been installed; e.g.
+```
+[root@node001[mycluster] ~]# ipmitool raw 0x30 0x12
+ 01 e5 1b 01 2d 01 00 00 00 01 02 00 01 2d 37 ff
+ ff 08 c2 00 00 00 08 01 08 10 64 23 fa 01
+```
 
 ### Disk drive zoning on C6400 chassis
 
