@@ -24,7 +24,7 @@
       * [[R720|server/dell/rseries/r720]]
       * [[R730|server/dell/rseries/r730]]
     * M-Series
-      * [[M1000|server/dell/mseries/m1000]]
+      * [[M1000e|server/dell/mseries/m1000e]]
     * Integrated Dell Remote Access Controller ([[iDRAC|server/dell/idrac]])
   * HP Proliant
     * Legacy-BIOS configuration:
