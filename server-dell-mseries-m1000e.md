@@ -1,4 +1,4 @@
-# Dell PowerEdge M1000 Blade Chassis/Server
+# Dell PowerEdge M1000e Blade Chassis/Server
 
 ## Hardware Overview
 
