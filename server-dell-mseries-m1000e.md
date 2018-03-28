@@ -5,7 +5,7 @@
  * 10U modular enclosure holds up to sixteen half-height or eight full-height blade servers
  * Comes standard with 9 hot pluggable, redundant fan modules
  * 3x (non-redundant) or 6 x 2360W PSUs
- * 1x (std) or 2x (optional) management module
+ * 1x (std) or 2x (optional) Chassis Management Controller(s) (CMC)
  * 
 
 
