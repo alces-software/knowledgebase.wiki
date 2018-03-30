@@ -59,6 +59,7 @@ stack-unit 2 priority 2
 stack-unit 3 priority 3
 stack-unit 4 priority 4
 ```
+* Once stacked, only the stack master will accept new commands and synchronises the configuration across all stack members
 
 ### Saving switch details
 
