@@ -42,6 +42,24 @@ exit
 * Any existing port config is lost when you change modes; when the switch next boots, you'll see error messages when loading the config, which you can ignore. These errors won't be shown the next time the switch boots. 
 * Power down the switch, then power it back up after 60 seconds and check the settings have applied.
 
+
+## Stacking switches
+
+* Up to six switches can be stacked together, using 10Gb ports
+* Ports are assigned in order (P49->P50->P51->P52 correspond to stack-groups 0,1,2,3)
+* Use the following commands to turn on these ports; e.g. the following commands enable stacking on ports 49 and 50
+```
+stack-unit 1 stack-group 0
+stack-unit 1 stack-group 1
+```
+* Set stack-unit priorities; e.g. here for four switches
+```
+stack-unit 1 priority 1
+stack-unit 2 priority 2
+stack-unit 3 priority 3
+stack-unit 4 priority 4
+```
+
 ### Saving switch details
 
 Use the following commands to get information about the switch for asset sheets:
