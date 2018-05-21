@@ -19,6 +19,10 @@ Document is subject to change.
 
 ### Blade
 
+#### 630
+#### 640
+#### 830
+
  * Nodes are dual-socket Xeon E5-2600v3 or v4; supports 1 or 2 CPUs (max 145W). 
  * Can support two workstation-class CPUs (160W), but restrictions on drive and GPU type
  * Many chassis versions including 8 x 3.5" disks, 12 x 3.5", 8 x 2.5", 24 x 2.5", also available with dual 2.5" and three 3.5" rear drive options
