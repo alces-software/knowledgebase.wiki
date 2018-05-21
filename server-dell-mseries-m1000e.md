@@ -9,12 +9,15 @@ Document is subject to change.
 
 ## Hardware Overview
 
+### Chassis
+
  * 10U modular enclosure holds up to sixteen half-height or eight full-height blade servers
  * Comes standard with 9 hot pluggable, redundant fan modules
- * 3x (non-redundant) or 6 x 2360W PSUs
- * 1x (std) or 2x (optional) Chassis Management Controller(s) (CMC)
+ * 3x (non-redundant) or 6x 2360W PSUs
+ * 1x (standard) or 2x (optional) Chassis Management Controller(s) (CMC)
  * 
 
+### Blade
 
  * Nodes are dual-socket Xeon E5-2600v3 or v4; supports 1 or 2 CPUs (max 145W). 
  * Can support two workstation-class CPUs (160W), but restrictions on drive and GPU type
