@@ -36,6 +36,17 @@ interface ManagementEthernet 1/1
 ip address 10.111.0.91 255.255.0.0
 no shutdown
 exit
+interface range gig 1/1-1/48
+no shut
+switchport
+ex
+interface range ten 1/49-1/52
+no shut
+switchport
+ex
+interface vlan 1
+no shut
+ex
 ```
 
 * Remember to save changes using "end" and "write" commands after making changes
